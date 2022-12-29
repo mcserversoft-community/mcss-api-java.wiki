@@ -25,7 +25,7 @@ _In the dependencies section_
 <dependency>
   <groupId>dev.le-app</groupId>
   <artifactId>mcss-api-java</artifactId>
-  <version>1.2.1</version>
+  <version>1.2.1.1</version>
 </dependency>
 ```
 
